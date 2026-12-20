@@ -1,0 +1,18 @@
+Ref,Deger,Aciklama,Adet
+Q1,BC547,NPN transistor,1
+"D1,D2,D3",1N4007,Diyot (D1 koruma; D2/D3 kirpici),3
+D4,LED kirmizi 3/5 mm,Durum gostergesi,1
+R1,300k,Bias (ust),1
+R2,100k,Bias (alt),1
+R3,4k7,Kollektor yuku,1
+R4,1k,Emiter direnci,1
+R5,2k2,Kirpici seri direnc,1
+R6,1k,LED on direnci,1
+C1,100nF (104),Giris kuplaji,1
+C2,100nF (104),Cikis kuplaji,1
+C3,470uF 6V elektrolitik,Emiter bypass (+ emiter tarafi),1
+C4,100nF (104),Besleme filtresi (istege bagli),1
+RV1,10k pot,Ses seviyesi,1
+SW1,3PDT ayak anahtari (lehim bacakli),True bypass + LED,1
+"J1,J2",6.35 mm mono jak,Giris ve cikis,2
+J3,2.1 mm DC jak,5 V adaptor girisi (merkez +),1
